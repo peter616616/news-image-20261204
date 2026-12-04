@@ -1,8 +1,8 @@
 # news-image-20261204
 
 [![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
-[![rank](https://make.fun/badge/news-image-20261204/aetherdrifter/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard)
-[![reward](https://make.fun/badge/news-image-20261204/aetherdrifter/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/peter616616/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261204/peter616616/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
 One picture that sums up the world's news of **Friday, 4 December 2026**, entered in the [make.fun bounty of the same name](https://make.fun/bounty/news-image-20261204).
 
